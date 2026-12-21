@@ -2,13 +2,13 @@
 
 # Harsh Patel — Android Developer Portfolio
 
-🌐 **Live site:** [harshbpatel.vercel.app](https://harshbpatel.vercel.app/)
-
 **Android developer crafting fast, clean Kotlin apps people enjoy using.**
 
-[![Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit-ee3a1c?style=for-the-badge&logo=vercel&logoColor=white)](https://harshbpatel.vercel.app/)(https://harshpatel0909.github.io/harsh-patel-portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-patel0909/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshpatel0909)
+<a href="https://harshbpatel.vercel.app/"><img src="https://img.shields.io/badge/View_Live_Portfolio-FF3D00?style=for-the-badge&logo=vercel&logoColor=white" alt="View live portfolio" width="320"></a>
+
+<a href="https://www.linkedin.com/in/harsh-patel0909/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A84FF?style=for-the-badge" alt="Connect on LinkedIn" width="250"></a>
+&nbsp;
+<a href="https://github.com/harshpatel0909"><img src="https://img.shields.io/badge/Follow_on_GitHub-8B3DFF?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" width="250"></a>
 
 <img src="docs/screenshots/showcase.png" alt="Portfolio in day and night mode on desktop and mobile" width="100%">
 
