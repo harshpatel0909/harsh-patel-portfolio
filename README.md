@@ -2,9 +2,11 @@
 
 # Harsh Patel — Android Developer Portfolio
 
+🌐 **Live site:** [harshbpatel.vercel.app](https://harshbpatel.vercel.app/)
+
 **Android developer crafting fast, clean Kotlin apps people enjoy using.**
 
-[![Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit-ee3a1c?style=for-the-badge&logo=githubpages&logoColor=white)](https://harshpatel0909.github.io/harsh-patel-portfolio/)
+[![Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit-ee3a1c?style=for-the-badge&logo=vercel&logoColor=white)](https://harshbpatel.vercel.app/)(https://harshpatel0909.github.io/harsh-patel-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-patel0909/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshpatel0909)
 
@@ -83,7 +85,7 @@ Highlights include roughly 30% better app responsiveness, about 20% lower crash 
 
 | Project | Description | Stack |
 |---|---|---|
-| **[NoteApp Aurora](https://github.com/harshpatel0909)** | AI-powered notes app with Gemini that summarizes notes, fixes grammar and translates, and works offline-first | Kotlin · Jetpack Compose · Gemini API · Room |
+| **[NoteApp Aurora](https://github.com/harshpatel0909/NoteApp)** | AI-powered notes app with Gemini that summarizes notes, fixes grammar and translates, and works offline-first | Kotlin · Jetpack Compose · Gemini API · Room |
 | **Vision AI** | AI career coach that generates cover letters, industry reports and analytics (Product Owner, capstone) | Next.js · Node.js · PostgreSQL · Prisma |
 | **WomenStaySafe** | Emergency app for fast contact with services and image/video evidence sharing | Java · Android SDK · XML |
 | **Brand Hub** | Auto-generates event, festival and company cards for daily social posts | Java · Android SDK · XML |
@@ -138,7 +140,7 @@ Highlights include roughly 30% better app responsiveness, about 20% lower crash 
 - **Canadian Degree Equivalency** — World Education Services
 - **TCS Professional Skills** — TCS
 
-*The full list of 17 credentials is on the [portfolio](https://harshpatel0909.github.io/harsh-patel-portfolio/#certifications).*
+*The full list of 17 credentials is on the [portfolio](https://harshbpatel.vercel.app/#certifications).*
 
 ## Full Gallery
 
@@ -172,10 +174,11 @@ Highlights include roughly 30% better app responsiveness, about 20% lower crash 
 - Interactive experience timeline and skills table
 - Contact form that delivers messages straight to my inbox
 - Responsive layout from phones to wide desktop screens
+- - Deployed on Vercel
 
 ## Get in Touch
 
-I'm open to **Android Developer roles in Canada**. The best ways to reach me are the [contact form on my portfolio](https://harshpatel0909.github.io/harsh-patel-portfolio/#contact) and [LinkedIn](https://www.linkedin.com/in/harsh-patel0909/).
+I'm open to **Android Developer roles in Canada**. The best ways to reach me are the [contact form on my portfolio](https://harshbpatel.vercel.app/#contact) and [LinkedIn](https://www.linkedin.com/in/harsh-patel0909/).
 
 ---
 
